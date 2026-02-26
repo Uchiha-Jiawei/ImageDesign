@@ -1,0 +1,5 @@
+C:/QQ/QQFile/Design/build/CMakeFiles/VectorGraphicsEditor.dir
+C:/QQ/QQFile/Design/build/CMakeFiles/edit_cache.dir
+C:/QQ/QQFile/Design/build/CMakeFiles/rebuild_cache.dir
+C:/QQ/QQFile/Design/build/CMakeFiles/VectorGraphicsEditor_autogen_timestamp_deps.dir
+C:/QQ/QQFile/Design/build/CMakeFiles/VectorGraphicsEditor_autogen.dir
